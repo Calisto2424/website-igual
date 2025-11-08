@@ -1,0 +1,1303 @@
+/* Geral */
+body {
+  font-family: "Roboto", sans-serif; /* aplica em todo o site */
+  color: #000000ff;
+  padding-top: 103px; /* altura do cabeçalho completo (ajuste conforme necessário) */
+}
+
+/* Títulos */
+section h2 {
+  font-size: 2rem;
+  font-weight: 700; /* negrito */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+section h5 {
+  font-weight: 600;
+}
+
+section p {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 20px auto;
+  font-size: 1.05rem;
+  color: #444;
+}
+
+/* Ícones */
+#porque-igual i {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+/* Estatísticas */
+#porque-igual .numero {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* 🎨 Cores personalizáveis */
+.experiencia {
+  color: #007bff;
+} /* Azul */
+.clientes {
+  color: #28a745;
+} /* Verde */
+.suporte {
+  color: #000000ff;
+} /* Laranja */
+
+/* Separação suave */
+#porque-igual hr {
+  border: 0;
+  height: 1px;
+  background: #ddd;
+  margin: 50px 0;
+}
+
+/* Ícone de localização */
+
+.localizacao {
+  color: #dc3545; /* vermelho */
+  font-size: 1rem; /* reduz para acompanhar o texto */
+  line-height: 1; /* garante alinhamento vertical */
+  margin-top: 2px; /* ajuste fino se precisar */
+}
+
+.localizacao {
+  color: #dc3545 !important; /* vermelho */
+  font-size: 1.8rem !important; /* controla o tamanho direto */
+  line-height: 0 !important; /* ajuda no alinhamento */
+  position: relative !important;
+  top: 4px; /* move o ícone 2px para baixo */
+}
+
+/* Navbar */
+.navbar {
+  border-bottom: 4px solid #000000ff;
+}
+.navbar-brand {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: #05739eff !important;
+}
+.nav-link {
+  font-weight: 500;
+  color: #0a0a0aff !important;
+}
+.nav-link:hover {
+  color: #ffffffff !important;
+}
+
+/* Banner Carrossel */
+.carousel img {
+  height: 320px;
+  object-fit: cover;
+}
+
+/* Sessão "Porque Escolher" */
+section .fs-1 {
+  color: #009aa5ff;
+}
+
+/* Sessão CTA */
+.bg-primary {
+  background-color: #0056b3 !important;
+}
+
+/* Rodapé */
+
+.custom-footer {
+  background-color: #000 !important; /* preto */
+}
+
+/* --- Footer --- */
+footer {
+  background-color: #000000ff;
+}
+footer h5,
+footer h6 {
+  font-weight: bold;
+}
+
+body {
+  font-family: "Roboto", sans-serif; /* aplica em todo o site */
+}
+
+.navbar-brand {
+  color: #0ba5a5ff !important;
+  font-weight: bold;
+}
+
+/* Logo circular + nome */
+.logo-nome {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%; /* deixa circular */
+}
+
+.nome-empresa {
+  font-size: 20px;
+  font-weight: bold;
+  color: #ffffffff !important;
+}
+
+/* Botões filtro */
+.filtros {
+  margin-bottom: 20px;
+}
+.filtro-btn {
+  padding: 5px 10px;
+  cursor: pointer;
+  margin-right: 5px;
+  border: none;
+  background: #1e90ff;
+  color: white;
+  border-radius: 5px;
+}
+.filtro-btn.active,
+.filtro-btn:hover {
+  background: #0b5ea8;
+}
+
+/* --- Footer --- */
+footer {
+  background: #1e90ff;
+  color: #fff;
+  padding: 20px 10%;
+  text-align: center;
+}
+
+/* --- WhatsApp --- */
+.whatsapp-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #25d366;
+  color: #fff;
+  padding: 15px 20px;
+  border-radius: 50px;
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 100;
+  transition: transform 0.3s;
+}
+.whatsapp-btn:hover {
+  transform: scale(1.1);
+}
+
+/* --- Navbar Customizada --- */
+.custom-navbar {
+  background-color: #0ba5a5ff !important; /* azul personalizado */
+}
+
+/* Apenas imagens dos produtos alimentares */
+.grade-produtos .produto img {
+  width: 100x; /* tamanho fixo */
+  height: 150px; /* quadrado */
+  object-fit: cover; /* corta proporcional */
+  border-radius: 8px; /* cantos arredondados */
+  transition: transform 0.3s ease; /* efeito hover */
+}
+
+.grade-produtos .produto img:hover {
+  transform: scale(1.03); /* leve zoom no hover */
+}
+
+.grade-produtos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; /* espaçamento entre produtos */
+  justify-content: center; /* centralizar na tela */
+}
+
+.grade-produtos .produto {
+  text-align: center;
+  flex: 1 1 200px; /* cada produto ocupa mínimo 200px e vai se adaptando */
+}
+
+/* Estilo da seção de produtos */
+#produtos {
+  background: #f8f9fa; /* cinza claro para destacar */
+}
+
+#produtos h2 {
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+/* Cartões */
+#produtos .card {
+  border: none;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#produtos .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Imagem do produto */
+#produtos .card-img-top {
+  width: 200px; /* pequeno, tipo ícone */
+  height: 200px;
+  object-fit: contain; /* não distorce */
+  margin: 20px auto 10px auto;
+  display: block;
+}
+
+/* Texto do produto */
+#produtos .card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+#produtos .card-text {
+  font-size: 0.9rem;
+  color: #555;
+  text-align: center;
+  min-height: 50px; /* para alinhar as descrições */
+}
+
+/* Botão consultar */
+#produtos .btn {
+  margin-top: 10px;
+  font-weight: 500;
+  border-radius: 6px;
+}
+
+/* Sessão Sobre a Igual */
+#sobre-resumo h2 {
+  font-size: 2.2rem; /* aumenta o título */
+  font-weight: 700; /* negrito */
+}
+
+#sobre-resumo p {
+  font-size: 1.1rem;
+  color: #000000c9;
+  max-width: 800px; /* não deixa o texto ficar muito largo */
+  margin: 0 auto 20px auto;
+}
+
+#sobre-resumo .btn {
+  font-size: 1rem;
+  padding: 10px 20px;
+  border-radius: 6px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: bold;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+p,
+a,
+li,
+span,
+button {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: normal;
+}
+
+a.btn-vermais {
+  background-color: #fff !important;
+  color: #000 !important;
+  border: 1px solid #000 !important;
+  font-weight: bold;
+  font-size: 0.8rem !important; /* ainda menor */
+  padding: 8px 16px !important; /* reduz mais */
+  border-radius: 4px !important;
+  line-height: 1.2 !important; /* altura ajustada */
+}
+
+a.btn-vermais:hover {
+  background-color: #000 !important;
+  color: #fff !important;
+}
+
+/* Wrapper para centralizar */
+.btn-verprodutos-wrapper {
+  text-align: center; /* centraliza o conteúdo */
+  margin-top: 5px; /* dá respiro em relação aos cards */
+}
+
+/* Estilo do botão */
+.btn-verprodutos {
+  display: inline-block;
+  padding: 6px 10px;
+  background-color: #046161ff;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-verprodutos:hover {
+  background-color: #055157ff;
+  color: #fff;
+}
+
+/* Fonte padrão para todo o site */
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+.categoria-card {
+  width: 100%;
+  margin: 0;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.categoria-card:hover {
+  transform: scale(1.01);
+}
+
+/* Imagem */
+.categoria-card img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+/* Corpo do card */
+.categoria-card .card-body {
+  padding: 10px;
+}
+
+/* Nome da categoria */
+.categoria-card .card-title {
+  font-weight: 700;
+  font-size: 1rem;
+  margin: 0;
+}
+
+/* Badge Destaque */
+.badge-destaque {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #fff;
+  background-color: #007bff;
+  padding: 3px 8px;
+  border-radius: 12px;
+}
+
+/* Texto */
+.categoria-card .card-text {
+  font-size: 0.85rem;
+  color: #555;
+  margin-top: 8px;
+  margin-bottom: 10px;
+}
+
+.categoria-card .card-body {
+  border-top: 1px solid #000000ff; /* linha fina */
+  padding-top: 10px; /* espaço para respirar */
+}
+
+/* Botão */
+a.btn-ver {
+  display: inline-block;
+  font-size: 0.75rem;
+  padding: 5px 10px;
+  background-color: transparent;
+  border: 1px solid #000;
+  border-radius: 4px;
+  color: #000;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+a.btn-ver:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+/* Nome da categoria (negrito) */
+.categoria-card .card-title {
+  font-weight: 700; /* negrito */
+  font-size: 1rem;
+  margin-bottom: 5px;
+}
+
+/* Texto da descrição */
+.categoria-card .card-text {
+  font-weight: 400;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* Botão */
+a.btn-ver {
+  display: inline-block;
+  font-size: 0.8rem;
+  padding: 6px 12px;
+  background-color: transparent;
+  border: 1px solid #000;
+  border-radius: 4px;
+  color: #000;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+a.btn-ver:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+/* Botão */
+.btn-ver {
+  display: inline-block;
+  margin-top: auto;
+  padding: 8px 16px;
+  background-color: #c5cdd6ff;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-ver:hover {
+  background-color: #0056b3;
+}
+
+#agentes {
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+}
+
+#agentes .agentes-text {
+  font-family: "Roboto", sans-serif;
+  font-size: 0.9rem; /* texto pequeno */
+  color: #333;
+}
+
+#agentes .titulo-agentes {
+  font-weight: bold;
+  margin-right: 5px; /* espaço entre o título e as atividades */
+}
+
+#whatsapp-btn {
+  position: fixed;
+  bottom: 20px; /* distância do fundo */
+  right: 30px; /* distância da direita */
+  background-color: #25d366; /* verde WhatsApp */
+  color: white;
+  font-size: 22px; /* tamanho do ícone */
+  padding: 10px;
+  border-radius: 100%;
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+  z-index: 9999;
+}
+
+#whatsapp-btn:hover {
+  background-color: #1ebe5b; /* tom mais escuro no hover */
+  color: white;
+}
+
+/* Banner superior */
+.footer-top {
+  background: linear-gradient(90deg, #05739eff, #01685fff);
+}
+
+/* Rodapé principal */
+.footer {
+  background-color: #02010eff !important;
+  color: #fff;
+}
+
+.footer h6,
+.footer h5 {
+  margin-bottom: 1rem;
+}
+
+.footer .footer-link {
+  color: #bbb;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.footer .footer-link:hover {
+  color: #fff;
+}
+
+/* Ícones sociais */
+.footer .social-icons a {
+  color: #fff;
+  margin-right: 12px;
+  font-size: 1.2rem;
+  transition: color 0.3s ease;
+}
+.footer .social-icons a:hover {
+  color: #00b894;
+}
+
+/* Bloco antes do rodapé */
+.footer-top {
+  background-color: #f8f9fa; /* fundo suave cinza claro */
+  padding: 50px 20px;
+  font-family: "Roboto", sans-serif;
+  border-top: 1px solid #e0e0e0; /* linha discreta separando */
+  text-align: center; /* 🔹 centraliza todo o conteúdo */
+}
+
+.footer-top h2 {
+  font-weight: 700; /* negrito */
+  font-size: 2rem; /* menor que título principal */
+  margin-bottom: 10px;
+  color: #ffffffff !important;
+}
+
+.footer-top .footer-subdesc {
+  font-size: 0.9rem;
+  color: #ffffffff; /* cinza médio */
+  margin-bottom: 20px;
+}
+
+/* Botões */
+.footer-top .btn {
+  font-size: 0.85rem;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  margin: 5px; /* 🔹 afasta os botões entre si */
+}
+
+.footer-top .btn-light {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  color: #000;
+}
+
+.footer-top .btn-light:hover {
+  background-color: #c7cdd3ff;
+}
+
+.footer-top .btn-success {
+  background-color: #25d366; /* verde WhatsApp */
+  border: none;
+  color: #fff;
+}
+
+.footer-top .btn-success:hover {
+  background-color: #1ebe57;
+}
+
+<!-- CSS para controlar largura e altura -- > <st > .valor-card {
+  min-height: 200px; /* controla altura mínima */
+  max-height: 350px; /* controla altura máxima */
+  width: 100%; /* ocupa a largura da coluna */
+}
+
+/* se quiser definir largura fixa em desktop */
+@media (min-width: 992px) {
+  .valor-card {
+    min-width: 200px;
+    max-width: 250px;
+    margin: 0 auto; /* centraliza dentro da coluna */
+  }
+}
+
+/* Banner Sobre */
+.banner-sobre {
+  background: linear-gradient(
+    135deg,
+    #0a1a33,
+    #0d3d8d
+  ); /* degrade azul escuro -> azul */
+  height: 300px;
+  padding: 40px 0;
+}
+
+.badge-sobre {
+  background-color: #00a884; /* verde */
+  color: white;
+  padding: 6px 15px;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.banner-sobre h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.banner-sobre p {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto;
+  color: #ffffffff;
+}
+
+/* Estilo base para todos os banners */
+.banner-sessao {
+  background: linear-gradient(135deg, #0d1b2a, #1b263b, #0d47a1);
+  color: #fff;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.banner-sessao h1 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #fff;
+}
+
+.banner-sessao p {
+  font-size: 1.1rem;
+  max-width: 700px;
+  margin: 0 auto;
+  color: #d1d1d1; /* descrição mais clara */
+}
+
+.banner-sessao .badge {
+  background: #00b894;
+  color: #fff;
+  padding: 6px 14px;
+  font-size: 0.9rem;
+  border-radius: 30px;
+  display: inline-block;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Personalizações individuais */
+.banner-produtos {
+  background: linear-gradient(135deg, #004e92, #000428);
+}
+
+.banner-servicos {
+  background: linear-gradient(135deg, #006266, #0a3d62);
+}
+
+.banner-clientes {
+  background: linear-gradient(135deg, #004e92, #000428);
+}
+
+.banner-contactos {
+  background: linear-gradient(135deg, #004e92, #000428);
+}
+
+:root {
+  --altura-card: 220px; /* altura padrão da imagem */
+  --espaco-card: 100%; /* largura total dos cards */
+}
+
+/* Barra de pesquisa e categorias */
+.filter-bar {
+  position: sticky;
+  top: 80px; /* ajuste conforme cabeçalho */
+  z-index: 1000;
+  background: #fff;
+  padding: 8px 0;
+}
+
+.search-bar,
+.category-bar {
+  width: 180px;
+  font-size: 0.8rem;
+  padding: 4px 6px;
+}
+
+.search-bar::placeholder {
+  font-size: 0.75rem;
+}
+
+/* Cards de produtos */
+.product-img img {
+  width: 100%;
+  height: 200px; /* ajuste altura da imagem */
+  object-fit: cover;
+  border-bottom: 1px solid #ddd; /* divisor fino */
+}
+
+.product-body {
+  padding: 10px;
+  font-size: 0.85rem;
+}
+
+/* Botões dentro dos cards */
+.btn-prod {
+  font-size: 0.75rem;
+  background: transparent;
+  border: none;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.btn-prod:hover {
+  color: #0056b3;
+}
+
+/* ==== CONTROLE DE TAMANHO DOS CARDS ==== */
+.product-card .card {
+  height: var(--card-height, 320px); /* altura padrão (ajustável) */
+  width: 100%; /* ocupa todo espaço disponível */
+  border: 1px solid #ddd;
+  border-radius: 1px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ==== IMAGEM DO PRODUTO ==== */
+.product-img {
+  flex: 1; /* parte maior */
+}
+
+.product-img img {
+  width: 100%;
+  height: 90%;
+  object-fit: cover; /* mantém proporção sem distorcer */
+}
+
+/* ==== PARTE INFERIOR DO CARD ==== */
+.product-body {
+  flex: 20; /* parte menor */
+  padding: 15px 20px;
+  font-size: 1rem;
+}
+
+/* ==== TITULO E ETIQUETA DESTAQUE ==== */
+.product-body h6 {
+  font-weight: bold;
+  margin: 10;
+  font-size: 1rem;
+}
+
+.product-body small {
+  font-size: 0.75rem;
+}
+
+/* ==== BOTÕES ==== */
+.btn-prod {
+  font-size: 0.75rem;
+  background: transparent;
+  border: none;
+  color: #007bff;
+  text-decoration: none;
+}
+
+.btn-prod:hover {
+  color: #0056b3;
+}
+
+/* ==== LAYOUT SEM ESPAÇOS LATERAIS ==== */
+#produtos .row {
+  margin-left: 5px;
+  margin-right: 5px;
+}
+
+#produtos .col {
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+.offcanvas {
+  width: 320px; /* largura do menu lateral */
+}
+
+.offcanvas-body a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+}
+
+.offcanvas-body a:hover {
+  color: #007bff;
+}
+
+.footer {
+  background-color: #0e0e0e;
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-size: 0.9rem;
+  width: 100%;
+}
+
+.footer-logo {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.footer-link {
+  color: #cfcfcf;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 5px;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+}
+
+.social-icons a {
+  color: #cfcfcf;
+  font-size: 1rem;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social-icons a:hover {
+  color: #ffffff;
+  transform: scale(1.1);
+}
+
+/* Mantém as colunas bem distribuídas */
+.footer .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.footer .col-lg-4,
+.footer .col-lg-2,
+.footer .col-lg-3 {
+  flex: 1;
+  min-width: 220px;
+}
+
+/* Remove margens laterais e força o rodapé ocupar toda a tela */
+.container-fluid {
+  padding-left: 2% !important;
+  padding-right: 2% !important;
+}
+
+/* Linha inferior */
+.footer .border-top {
+  border-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .footer .row {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-logo {
+    margin: 0 auto 10px;
+  }
+
+  .footer .col-lg-4,
+  .footer .col-lg-2,
+  .footer .col-lg-3 {
+    width: 100%;
+  }
+}
+
+.categoria-item {
+  display: flex;
+  align-items: stretch;
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  height: 320px;
+}
+
+.categoria-img {
+  flex: 0 0 75%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #f1f1f1;
+}
+
+.categoria-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain; /* Mostra a imagem completa sem cortar */
+  transition: none;
+}
+
+.categoria-info {
+  flex: 0 0 25%;
+  background-color: #f8f9fa;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+}
+
+.categoria-info h5 {
+  font-size: 1rem;
+  margin-bottom: 0.3rem;
+}
+
+.categoria-info p {
+  font-size: 0.85rem;
+  color: #6c757d;
+  line-height: 1.4;
+}
+
+/* Controles do carrossel */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: rgba(0, 0, 0, 0.6);
+  border-radius: 50%;
+  padding: 15px;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .categoria-item {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .categoria-img {
+    height: 200px;
+  }
+
+  .categoria-info {
+    flex: 100%;
+    padding: 1rem;
+    text-align: center;
+  }
+}
+
+/* Sugestão flutuante de Produtos e Serviços */
+.dropdown-sugestao {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: #ffffff;
+  border-radius: 1px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  padding: 5px 0;
+  z-index: 1000;
+  width: 220px;
+}
+
+.dropdown-sugestao .dropdown-item {
+  display: block;
+  padding: 5px 10px;
+  color: #333;
+  text-decoration: none;
+  font-weight: 250;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.dropdown-sugestao .dropdown-item:hover {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.nav-item.dropdown:hover .dropdown-sugestao {
+  display: block;
+}
+
+/* ---------- Contact section styles ---------- */
+#contactos {
+  font-family: "Roboto", "Poppins", sans-serif;
+  color: #102a43;
+}
+
+/* titles */
+.section-title {
+  font-size: 1.6rem;
+  color: #0b2545;
+}
+.section-title-sm {
+  font-size: 1.05rem;
+  color: #0b2545;
+}
+
+/* form inputs */
+.form-input {
+  border-radius: 8px;
+  border: 1px solid #e6eef6;
+  padding: 10px 12px;
+  background: #fff;
+}
+.form-input:focus {
+  box-shadow: 0 0 0 4px rgba(11, 37, 69, 0.06);
+  border-color: #0b63d3;
+  outline: none;
+}
+
+/* big send button */
+.btn-send {
+  background: linear-gradient(90deg, #0b63d3, #0a53b6);
+  color: #fff;
+  font-weight: 700;
+  padding: 12px 16px;
+  border-radius: 8px;
+  border: none;
+  box-shadow: 0 6px 18px rgba(11, 99, 211, 0.18);
+  transition: transform 0.14s ease, box-shadow 0.14s ease;
+}
+.btn-send:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(11, 99, 211, 0.22);
+}
+
+/* map panel */
+.map-panel {
+  background: #f3f7fb;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* quick contact card */
+.quick-contact .card-body {
+  padding: 18px;
+}
+.contact-row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 8px 0;
+  border-radius: 6px;
+}
+.contact-icon {
+  min-width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  background: #eef8f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #1f8f4a;
+  font-size: 18px;
+}
+.contact-text .small {
+  font-size: 0.75rem;
+  color: #7b8ca6;
+}
+.contact-text .fw-semibold {
+  font-size: 0.95rem;
+  color: #16283b;
+}
+
+/* social buttons */
+.social-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  border: 1px solid #e9f0f6;
+  color: #304a6a;
+  text-decoration: none;
+  background: #fff;
+}
+.social-btn:hover {
+  background: #0b63d3;
+  color: #fff;
+  border-color: transparent;
+  transform: translateY(-3px);
+}
+
+/* FAQ */
+.faq-list {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.faq-entry {
+  padding: 18px 0;
+  border-bottom: 1px solid rgba(13, 110, 253, 0.06);
+}
+.faq-q {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 1rem;
+  margin-bottom: 8px;
+  color: #0c2a44;
+}
+.faq-bar {
+  display: inline-block;
+  width: 4px;
+  height: 28px;
+  background: #0d6efd;
+  border-radius: 2px;
+  margin-right: 8px;
+}
+.faq-a {
+  color: #53657a;
+  margin-left: 16px;
+  line-height: 1.6;
+}
+
+/* responsive tweaks */
+@media (max-width: 991px) {
+  .map-panel iframe {
+    height: 200px;
+  }
+  .btn-send {
+    padding: 10px;
+  }
+}
+@media (max-width: 575px) {
+  .contact-row {
+    gap: 10px;
+  }
+  .contact-icon {
+    min-width: 36px;
+    height: 36px;
+  }
+}
+
+/* Loader overlay */
+#loader-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.49);
+  z-index: 9999;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: "Roboto", sans-serif;
+}
+
+/* Loader circular */
+.loader {
+  border: 5px solid #e0e0e0;
+  border-top: 5px solid #0056d2;
+  border-radius: 50%;
+  width: 60px;
+  height: 60px;
+  animation: spin 1s linear infinite;
+  margin-bottom: 15px;
+}
+
+#loader-overlay p {
+  font-size: 1.1rem;
+  color: #333;
+  font-weight: 500;
+}
+
+/* Animação do spinner */
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+#loading-spinner {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.85);
+  z-index: 9999;
+  justify-content: center;
+  align-items: center;
+}
+
+#loading-spinner::after {
+  content: "";
+  width: 50px;
+  height: 50px;
+  border: 5px solid #ccc;
+  border-top-color: #007bff;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.mensagem-aviso {
+  display: none;
+  margin-top: 15px;
+  width: 40%;
+  color: red;
+  font-size: 15px;
+  font-weight: 500;
+  text-align: left;
+  transition: all 0.3s ease;
+}
+
+
+
+/* === Banner de topo === */
+.banner-topo {
+  position: relative;
+  width: 100vw; /* ocupa toda a largura da tela */
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+  overflow: hidden;
+}
+
+.banner-img {
+  width: 100%;
+  height: 350px; /* ajusta a altura conforme o design */
+  object-fit: cover;
+  display: block;
+}
+
+.banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4); /* escurece a imagem ligeiramente */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.banner-overlay h1 {
+  color: #fff;
+  font-size: 2.5rem;
+  font-weight: bold;
+}
+
+/* === Espaço abaixo do banner === */
+.contact-section {
+  margin-top: 60px;
+}
+
+@media (max-width: 768px) {
+  .banner-img {
+    height: 220px;
+  }
+  .contact-section {
+    margin-top: 40px;
+  }
+}

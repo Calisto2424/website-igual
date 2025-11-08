@@ -1,0 +1,252 @@
+{% extends "base.html" %}
+{% block title %}Início - IGUAL I.A LDA{% endblock %}
+{% block content %}
+
+
+
+
+
+<!-- Carrossel -->
+<section class="banner-topo">
+  <div id="carouselInicio" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="{{ url_for('static', filename='img/igualcapa.png') }}" class="d-block w-100" alt="Banner 1">
+      </div>
+      <div class="carousel-item">
+        <img src="{{ url_for('static', filename='img/relogio.png') }}" class="d-block w-100" alt="Banner 2">
+      </div>
+      <div class="carousel-item">
+        <img src="{{ url_for('static', filename='img/fornecedor.jpg') }}" class="d-block w-100" alt="Banner 3">
+      </div>
+      <div class="carousel-item">
+        <img src="{{ url_for('static', filename='img/refresco.jpg') }}" class="d-block w-100" alt="Banner 4">
+      </div>
+      <div class="carousel-item">
+        <img src="{{ url_for('static', filename='img/vegetais.jpg') }}" class="d-block w-100" alt="Banner 5">
+      </div>
+    </div>
+
+    <botton class="carousel-control-prev" type="button" data-bs-target="#carouselInicio" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </botton>
+    <botton class="carousel-control-next" type="button" data-bs-target="#carouselInicio" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </botton>
+  </div>
+</section>
+
+<!-- Sobre a IGUAL I.A LDA (resumido) -->
+
+<section id="sobre-resumo" class="py-5 text-center">
+  <div class="container">
+    <h2 class="mb-3">Sobre a IGUAL</h2>
+    <p class="lead">
+    <p>Fundada com o objectivo de revolucionar o mercado
+      de fornecimento em moçambique, a Igual i.a lda
+      estabeleceu-se como uma empresa de confiança, especializada em comércio, importação,
+      exportação e distribuição de produtos alimentares,
+      bebidas, material de Construção, produtos de confeitaria,
+      peixes, mariscos, eletrodomesticos e Produtos não especificados.</p>
+    </p>
+    <a href="{{ url_for('sobre') }}" class="btn btn-vermais">
+      Saiba Mais <i class="fa-solid fa-arrow-right ms-2"></i>
+    </a>
+
+  </div>
+</section>
+
+<section class="categorias-visual py-5 bg-light">
+  <div class="container-fluid px-5">
+
+    <!-- Título -->
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-primary">Categorias de Produtos</h2>
+      <p class="text-muted">
+        A <strong>IGUAL </strong> atua como agente de comércio por grosso de matérias-primas agrícolas,
+        têxteis, animais vivos e produtos semiacabados, abrangendo diversas categorias do mercado.
+      </p>
+    </div>
+
+    <!-- Carrossel de Categorias -->
+    <div id="categoriasCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+      <div class="carousel-inner">
+
+        <!-- Categoria 1 -->
+        <div class="carousel-item active">
+          <div class="categoria-item d-flex align-items-center">
+            <div class="categoria-img">
+              <img src="{{ url_for('static', filename='img/categorias/maça.jpg') }}" alt="Produtos Alimentares">
+            </div>
+            <div class="categoria-info p-4">
+              <h5 class="fw-bold text-primary mb-2">Produtos Alimentares</h5>
+              <p>Comércio e distribuição de produtos alimentares e matérias-primas agrícolas.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Categoria 2 -->
+        <div class="carousel-item">
+          <div class="categoria-item d-flex align-items-center">
+            <div class="categoria-img">
+              <img src="{{ url_for('static', filename='img/categorias/refresco.jpg') }}" alt="Frutas e Hortícolas">
+            </div>
+            <div class="categoria-info p-4">
+              <h5 class="fw-bold text-primary mb-2">Frutas e Hortícolas</h5>
+              <p>Fornecimento de frutas tropicais, legumes e hortaliças frescas.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Categoria 3 -->
+        <div class="carousel-item">
+          <div class="categoria-item d-flex align-items-center">
+            <div class="categoria-img">
+              <img src="{{ url_for('static', filename='img/categorias/bebida4.jpg') }}" alt="Carnes e Produtos do Mar">
+            </div>
+            <div class="categoria-info p-4">
+              <h5 class="fw-bold text-primary mb-2">Carnes e Produtos do Mar</h5>
+              <p>Distribuição de carnes frescas, congeladas e produtos do mar.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Categoria 4 -->
+        <div class="carousel-item">
+          <div class="categoria-item d-flex align-items-center">
+            <div class="categoria-img">
+              <img src="{{ url_for('static', filename='img/categorias/carne1.jpg') }}" alt="Materiais de Construção">
+            </div>
+            <div class="categoria-info p-4">
+              <h5 class="fw-bold text-primary mb-2">Materiais de Construção</h5>
+              <p>Fornecimento de cimento, ferro, madeira e outros materiais essenciais.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Categoria 5 -->
+        <div class="carousel-item">
+          <div class="categoria-item d-flex align-items-center">
+            <div class="categoria-img">
+              <img src="{{ url_for('static', filename='img/categorias/bebida1.jpg') }}"
+                alt="Eletrodomésticos e Artigos Domésticos">
+            </div>
+            <div class="categoria-info p-4">
+              <h5 class="fw-bold text-primary mb-2">Eletrodomésticos e Artigos Domésticos</h5>
+              <p>Venda e distribuição de eletrodomésticos, utensílios e artigos para o lar.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Controles -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#categoriasCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#categoriasCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<!-- Porque Escolher a IGUAL I.A LDA -->
+
+<section id="porque-igual" class="py-4">
+  <div class="container-fluit">
+
+    <!-- Título principal -->
+    <h2 class="mb-3">Porque Escolher a IGUAL?</h2>
+    <p class="mb-5">
+      Oferecemos soluções completas.
+    </p>
+
+    <!-- Ícones -->
+    <div class="row text-center mb-5">
+      <div class="col-md-3">
+        <i class="fa-solid fa-globe fs-1 mb-3 experiencia"></i>
+        <h5>Importação & Exportação</h5>
+        <p>Serviços especializados de comércio internacional</p>
+      </div>
+      <div class="col-md-3">
+        <i class="fa-solid fa-truck fs-1 mb-3 clientes"></i>
+        <h5>Distribuição Nacional</h5>
+        <p>Cobertura completa em todo Moçambique</p>
+      </div>
+      <div class="col-md-3">
+        <i class="fa-solid fa-handshake fs-1 mb-3 suporte"></i>
+        <h5>Atendimento Personalizado</h5>
+        <p>Equipa dedicada para suas necessidades</p>
+      </div>
+      <div class="col-md-3">
+        <i class="fa-solid fa-shield-halved fs-1 mb-3 experiencia"></i>
+        <h5>Qualidade Garantida</h5>
+        <p>Produtos certificados</p>
+      </div>
+    </div>
+
+    <!-- Separação -->
+    <hr class="my-5">
+
+    <!-- Título secundário com ícone -->
+    <div class="text-center mb-4 d-flex justify-content-center align-items-center gap-2">
+      <i class="fa-solid fa-location-dot localizacao"></i>
+      <h2 class="m-2">Servindo Todo Moçambique</h2>
+    </div>
+
+    <p class="mb-5">
+      Com sede em Nampula, atendemos clientes em todo o território nacional,
+      oferecendo produtos de qualidade e serviços de excelência.
+    </p>
+
+    <!-- Estatísticas -->
+    <div class="row text-center">
+      <div class="col-md-4">
+        <h3 class="numero experiencia">2+</h3>
+        <p>Anos de Experiência</p>
+      </div>
+      <div class="col-md-4">
+        <h3 class="numero clientes">50+</h3>
+        <p>Clientes Satisfeitos</p>
+      </div>
+      <div class="col-md-4">
+        <h3 class="numero suporte">24/7</h3>
+        <p>Suporte ao Cliente</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+{% endblock %}
+
+
+
+
+{% block before_footer %}
+
+<!-- Banner superior de Rodape -->
+<section class="footer-top text-center py-5">
+  <div class="container">
+    <h2 class="fw-bold">Pronto para começar?</h2>
+    <p class="footer-subdesc">
+      Entre em contacto connosco e descubra como podemos te ajudar.
+    </p>
+    <div class="d-flex justify-content-center gap-3 mt-3">
+      <a href="call:871582209" class="btn btn-light">
+        Contactar Agora
+      </a>
+      <a href="https://wa.me/+258 861 016 278" target="_blank" class="btn btn-success">
+        <i class="fa-brands fa-whatsapp"></i> WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+{% endblock %}
